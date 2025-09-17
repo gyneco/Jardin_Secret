@@ -1,0 +1,58 @@
+header{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: (10, 10, 10, 0.568);
+}
+.debut{
+    background-color: rgba(10, 10, 10, 0.568) ;
+    backdrop-filter: blur(5px);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:#ffd700 ;
+    box-shadow: 0 0 11px #ffd700 ;
+    border-radius: 60px;
+    height:500px;
+    margin-top: 80px;
+    text-align: center;
+    padding-top: 20px;
+    width: 1000px;
+    margin-left: 200px;
+}
+body{
+    background-image:url(fond-de-produit-marron.jpg);
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    background-attachment: fixed;
+    background-position: center;
+}
+nav  a{
+     text-decoration: none;
+     color: #ffd700;
+     margin-top: 20px;
+     margin-left: 100px;
+
+}
+.bouton{
+    background-color:#fad502 ;
+    border: solid 2px #fad502;
+    border-radius:90px ;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-style: none;
+    text-decoration: none;
+    font-size: 30px;
+    color: black;   
+    box-shadow: 0 0 10px gold;
+    
+}
+nav a:hover{
+    text-decoration: underline;
+    text-decoration-color: #fad502;
+    text-decoration-thickness: 1px;
+    transition: 0.3s ease;
+    text-shadow: 0 0 8px  #fad502;
+}

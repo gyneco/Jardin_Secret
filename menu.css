@@ -1,0 +1,161 @@
+header{
+    background-image: linear-gradient(rgba(2, 2, 2, 0.089)),url(gold.jpg);
+    background-position: center;
+    padding-bottom:40px ;
+    margin-top: -100px;
+    padding-right: 30px;
+    padding-left: 55px;
+    padding-top: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.205);
+    z-index: 1000;
+}
+nav  a{
+     text-decoration: none;
+     color: white;
+     font-size: 25px;
+     font-weight: bold;
+     margin-left: 200px;
+     margin-top: 40px;
+     }
+nav a:hover{
+    text-decoration-color: #fad502;
+    text-shadow: 0 0 25px white ;
+}
+body{
+    color:#fad502;
+    background-color: white;
+    background-position: center;
+    margin-top: 100px;
+}
+.premier-plat{
+    color: black;
+    border: solid 3px gold;
+    margin: 45px 50px 50px 100px;
+    margin-top: 100px;
+    width: 450px;
+    border-radius: 60px;
+    text-align: center;
+    background-color:white;
+    box-shadow: 0 0 38px gold;
+    border-style:dashed ;
+}
+.premier-plat:hover{
+position: relative;
+bottom: 35px;
+}
+.description1{
+    font-size: 20px;
+}
+.deuxieme-plat{
+    color:black;
+    border: solid 3px gold;
+    margin: 45px 50px 50px 700px;
+    margin-top: -300px;
+    width: 450px;
+    border-radius: 60px;
+    text-align: center;
+    background-color:white;
+    box-shadow: 0 0 38px gold;
+    border-style: dashed;
+}
+.deuxieme-plat:hover{
+  position: relative;
+  bottom: 35px;  
+}
+.description2{
+font-size: 20px;
+}
+.troisieme-plat{
+    color: black;
+    border: solid 3px gold;
+    margin: 45px 50px 50px 100px;
+    margin-top: -100px;
+    width: 450px;
+    border-radius: 60px;
+    text-align: center;
+    background-color:white;
+    box-shadow: 0 0 38px gold;
+    border-style: dashed;
+}
+.troisieme-plat:hover{
+    position: relative;
+    bottom: 35px;
+}
+.description3{
+    font-size: 20px;
+}
+.quatrieme-plat{
+    color: black;
+    border: solid 3px gold;
+    margin: 45px 50px 50px 700px;
+    margin-top: -300px;
+    width: 450px;
+    border-radius: 60px;
+    text-align: center;
+    background-color:white; 
+    box-shadow: 0 0 38px gold;
+    border-style: dashed;
+}
+.quatrieme-plat:hover{
+    position: relative;
+    bottom: 35px;
+}
+.description4{
+    font-size: 20px;
+}
+.cinquième-plat{
+    color: black;
+    border: solid 3px gold;
+    margin: 45px 50px 50px 100px;
+    margin-top: -100px;
+    width: 450px;
+    border-radius: 60px;
+    text-align: center;
+    background-color:white;
+    box-shadow: 0 0 38px gold;
+    border-style: dashed;
+}
+.cinquième-plat:hover{
+    position: relative;
+    bottom: 35px;
+}
+.description5{
+    font-size: 20px;
+}
+h2{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.image-du-haut{
+    background-image: linear-gradient(rgba(5, 5, 5, 0.349)),url(Les_Grands_Buffets_Salon_Doré_02.jpg);
+    background-position: center;
+    height: 800px;
+}
+.présentation{
+   display: flex;
+   flex-direction: column; 
+   justify-content: center; 
+   align-items: center; 
+   color: white;
+   height: 650px; 
+   font-size: 30px;
+   font-weight: bold;
+   font-style: italic;
+   text-shadow: 0 0  8px white;
+   line-height: 0.5;
+   padding-top: 90px;
+   margin: auto;
+}
+button{
+    text-transform: uppercase;
+    font-style: italic;
+    border: solid 0.5px white;
+    background-color:transparent;
+    border-radius: 4px;
+    color: white;
+    margin-top: 10px;
+    box-shadow: 0 0 8px;
+}
+footer{
+    height: 400px;
+}
