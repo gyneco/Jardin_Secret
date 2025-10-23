@@ -1,0 +1,85 @@
+body{
+  background-image: url(fond-de-produit-marron.jpg);
+  background-position: center;
+  background-size: cover;
+  font-family: Georgia, serif;
+  margin: 0;
+}
+
+header{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background-color: rgba(10, 10, 10, 0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 15px 0;
+  z-index: 100;
+}
+
+nav a{
+  text-decoration: none;
+  color: #ffd700;
+  margin: 0 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a:hover{
+  text-decoration: underline;
+  text-decoration-color: #fad502;
+  text-shadow: 0 0 8px #fad502;
+  transition: 0.3s ease;
+}
+
+section{
+  width: 600px;
+  margin: 120px auto 50px auto; 
+  padding: 20px;
+  background-color: rgba(10, 10, 10, 0.568);
+  backdrop-filter: blur(5px);
+  border-radius: 13px;
+  box-shadow: 0 0 10px gold;
+  color: #fff;
+}
+
+h1{
+  text-align: center;
+  color: #fad502;
+  font-family:  'Playfair Display', serif;
+  font-size: 30px;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-color: rgba(170, 145, 8, 0.55);
+}
+
+.declaration{
+  font-family: 'Great Vibes',cursive;
+  text-align: center;
+  font-size: 25px;
+  font-style: italic;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.jour{
+  font-size: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  font-size: 16px;
+  transform: translateX(-30px);
+  transition: all 0.5s ease;
+  font-family: 'Great Vibes',cursive;
+}
+
+.jour.show{
+  transform: translateX(0);
+}
+
+hr{
+  border-style: dashed;
+  border-color: #fff;
+}

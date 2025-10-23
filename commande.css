@@ -1,5 +1,31 @@
+header{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background-color: rgba(10, 10, 10, 0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 15px 0;
+  z-index: 100;
+}
+
+nav a{
+  text-decoration: none;
+  color: #ffd700;
+  margin: 0 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a:hover{
+  text-decoration: underline;
+  text-decoration-color: #fad502;
+  text-shadow: 0 0 8px #fad502;
+  transition: 0.3s ease;
+}
 form{
-  width: 400px;          
+  width: 500px;          
   padding: 20px;         
   background-color: rgba(10, 10, 10, 0.568); 
   backdrop-filter: blur(3px);
@@ -8,7 +34,7 @@ form{
   display: flex;
   flex-direction: column;
   margin-left: 460px;
-  margin-top: 20px;
+  margin-top: 40px;
 }
 label{
     margin-bottom: 5px;
@@ -47,10 +73,80 @@ h1{
     color: white;
     text-align: center;
     font-size: 39px;
+    text-decoration: underline;
 }
 body{
-    background-image: url(photo-1513346940221-6f673d962e97.avif);
+    background-image: url(fond-de-produit-marron.jpg);
     background-position: center;
-    background-repeat: no-repeat;
     background-size: cover;
+} 
+input:focus,textarea:focus,select:focus{
+  outline: none;
+  box-shadow: 0 0 8px white;
+}
+@media screen and (max-width: 1024px) {
+  nav a {
+    margin-left: 80px; 
+    font-size: 20px;
+  }
+
+  form {
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  nav a {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  form {
+    width: 90%;
+    margin: 100px auto 50px auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  nav a {
+    font-size: 16px;
+  }
+
+  form {
+    width: 95%;
+    padding: 15px;
+    margin: 100px auto 30px auto;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  input, textarea, select, button {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+main{
+  margin-top: 60px;
 }

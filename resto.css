@@ -2,53 +2,23 @@ header{
     display: flex;
     justify-content: center;
     gap: 10px;
-    background-color: (10, 10, 10, 0.568);
-}
-.debut{
-    background-color: rgba(10, 10, 10, 0.568) ;
-    backdrop-filter: blur(5px);
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    color:#ffd700 ;
-    box-shadow: 0 0 11px #ffd700 ;
-    border-radius: 60px;
-    height:500px;
-    margin-top: 80px;
-    text-align: center;
-    padding-top: 20px;
-    width: 1000px;
-    margin-left: 200px;
-}
-body{
-    background-image:url(fond-de-produit-marron.jpg);
-    font-size: 30px;
-    font-style: italic;
-    font-weight: bold;
-    text-align: center;
+    background-color:black;
+    padding-bottom: 15px;
     background-attachment: fixed;
-    background-position: center;
+    position: fixed;
+    padding-left: 50px;
+    padding-right: 205px;
+    padding-top: 10px;
+    z-index: 1000px;
 }
 nav  a{
      text-decoration: none;
      color: #ffd700;
      margin-top: 20px;
-     margin-left: 100px;
-
-}
-.bouton{
-    background-color:#fad502 ;
-    border: solid 2px #fad502;
-    border-radius:90px ;
-    padding-top: 18px;
-    padding-bottom: 18px;
-    padding-left: 20px;
-    padding-right: 20px;
-    border-style: none;
-    text-decoration: none;
-    font-size: 30px;
-    color: black;   
-    box-shadow: 0 0 10px gold;
-    
-}
+     margin-left: 200px;
+     font-size: 20px;
+     font-weight: bold;
+   }
 nav a:hover{
     text-decoration: underline;
     text-decoration-color: #fad502;
@@ -56,3 +26,71 @@ nav a:hover{
     transition: 0.3s ease;
     text-shadow: 0 0 8px  #fad502;
 }
+body{
+  padding: 0;
+  margin: 0;
+}
+.debut{
+  background: linear-gradient(135deg, #000, #1a1a1a);
+  height: 700px;
+  padding-top: 100px;
+}
+button{
+  background-color: gold;
+  padding-bottom: 20px;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-top: 20px;
+  margin-top: 90px;
+  margin-left: 610px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 26px;
+  border-style: none;
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  box-shadow: 0 0 11px gold;
+  font-size: 20px;
+}
+h1{
+  color: gold;
+  text-align: center;
+  font-size: 55px;
+  font-style: italic;
+  margin-left: 90px;
+  text-shadow: 0 0 10px ;
+  margin-top: 60px; 
+  font-family: 'Playfair Display', serif;
+  }
+  p{
+    color: gold;
+    text-align: center;
+    font-size: 45px;
+    font-style: italic;
+    text-shadow: 0 0 8px ;
+    font-family: 'Great Vibes',cursive;
+    margin-top: 20px;
+  }
+  @keyframes uneanimation{
+    0%{
+      transform: translateX(-100%);
+    }
+    100%{
+      transform: translate(100%);
+    }
+  }
+ p{
+  overflow: hidden;
+  white-space: nowrap;
+  animation: uneanimation 15s linear infinite;
+ }
+ h1{
+  opacity: 0;
+  animation: second 5s forwards;
+ }
+@keyframes second{
+  to{
+    opacity: 1;
+  }
+}
+

@@ -1,38 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>commande en ligne</title>
-    <link rel="stylesheet" href="commande.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation en ligne</title>
+  <link rel="stylesheet" href="commande.css">
 </head>
 <body>
-    <script src="commande.js"></script>
-   <form action="" method="post">
 
-        <label for="nom">Nom</label>
-        <input type="text" id="nom" placeholder="Veuillez saisir votre nom" required>
+  <header>
+    <nav>
+      <a href="resto.html">Acceuil</a>
+      <a href="menu.html">Menu</a>
+      <a href="horaire.html">Horaire</a>
+      <a href="commande.html">Réservation</a>
+    </nav>
+  </header>
+  <main>
 
-        <label for="prenom">Prenom</label>
-        <input type="text" id="prenom" placeholder="Veuillez saisir votre Prenom" required>
+  <h1>Réservation en ligne</h1>
 
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="exemple@mail.com" required>
+  <form  method=post id="formulaire">
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" placeholder="Veuillez saisir votre nom" required>
 
-        <label for="telephone">Téléphone</label>
-        <input type="tel" id="telephone" placeholder="+221 774382030" required>
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" placeholder="Veuillez saisir votre prénom" required>
 
-        <label for="date">Date</label>
-        <input type="date" id="date" name="date"required>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="exemple@mail.com" required>
 
-        <label for="heure">Heure</label>
-        <input type="time" id="heure" name="heure" required>
+      <label for="telephone">Téléphone</label>
+      <input type="tel" id="telephone" placeholder="+221 774382030" required>
 
-        <label for="nombre de personne">Nombre de Personne</label>
-        <input type="number" id="nombre de personne" name="2" required>
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required>
 
-        <button type="submit">RESERVER</button>
+      <label for="heure">Heure</label>
+      <input type="time" id="heure" name="heure" required>
 
-   </form> 
+      <label for="nombre_personne">Nombre de personnes</label>
+      <input type="number" id="nombre_personne" name="nombre_personne" min="1" required>
+
+      <button onclick="window.open('message.html')" > Réserver</button>
+  </form>
+</main>
 </body>
-</html> 
+</html>
